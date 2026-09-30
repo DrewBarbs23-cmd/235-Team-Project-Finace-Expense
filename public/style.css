@@ -1,0 +1,62 @@
+/* Layout, colors, and spacing are kept in one file for easy editing. */
+:root { --green: #19644a; --ink: #23372e; --muted: #64736b; --line: #dce5de; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: Arial, sans-serif; color: var(--ink); background: #f4f7f2; line-height: 1.5; }
+.container { width: min(1180px, 92%); margin: auto; }
+header { background: white; border-bottom: 1px solid var(--line); padding: 23px 0; }
+.header-row, .heading-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { color: var(--green); font-size: 23px; font-weight: bold; text-decoration: none; }
+.brand span { display: block; font-size: 10px; letter-spacing: 2px; color: var(--muted); margin-top: 3px; }
+h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.15; letter-spacing: -1.5px; margin: 12px 0 24px; }
+h2 { font-size: 19px; margin: 0 0 12px; }
+p { margin-top: 0; }
+.eyebrow { font-size: 11px; letter-spacing: 2px; font-weight: bold; color: var(--green); }
+#auth-view { display: grid; grid-template-columns: 1.2fr 1fr; gap: 90px; align-items: center; padding: 55px 35px 75px; }
+.intro h1 { font-size: clamp(38px, 5vw, 60px); }
+.intro p { max-width: 390px; }
+.intro ul { padding-left: 20px; line-height: 2.1; margin: 25px 0; }
+.card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+label { display: block; font-size: 13px; font-weight: bold; margin: 13px 0 6px; }
+input, select, button { font: inherit; border-radius: 7px; }
+input, select { width: 100%; min-width: 0; border: 1px solid #bccbc0; padding: 10px 12px; background: white; color: var(--ink); }
+button { background: var(--green); color: white; border: 1px solid var(--green); padding: 10px 16px; cursor: pointer; }
+button:hover { filter: brightness(.9); }
+button:disabled { opacity: .6; cursor: wait; }
+form > button { width: 100%; margin-top: 20px; }
+.secondary { background: white; color: var(--green); }
+.text-button { background: transparent; color: var(--green); border: 0; padding: 16px 0 0; }
+:focus-visible { outline: 3px solid #dfaa43; outline-offset: 3px; }
+.note, footer { font-size: 13px; color: var(--muted); }
+#message { min-height: 24px; margin: 20px 0; font-weight: bold; }
+#message.error { color: #a12f26; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 12px 0 26px; }
+.summary h2 { font-size: 14px; font-weight: normal; }
+.amount { font-size: clamp(24px, 3vw, 36px); letter-spacing: -1px; margin: 8px 0 0; font-weight: bold; overflow-wrap: anywhere; }
+.positive { color: var(--green); }
+.balance-card { background: #e3eedb; }
+.workspace { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 24px; align-items: start; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+th { color: var(--muted); font-weight: normal; }
+th, td { padding: 13px 8px; border-bottom: 1px solid var(--line); }
+td { overflow-wrap: anywhere; }
+td small { display: block; color: var(--muted); }
+td button { padding: 5px 8px; font-size: 12px; margin: 2px; }
+.delete { color: #9d3329; background: white; border-color: #e5c7c2; }
+#empty { margin: 20px 0; color: var(--muted); }
+.category-card, #admin-section { margin-top: 24px; }
+.category-totals { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px; }
+.category-totals li { background: #f4f7f2; padding: 12px 18px; border-radius: 8px; }
+.category-totals strong { display: block; }
+footer { padding: 35px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 800px) {
+  #auth-view { grid-template-columns: 1fr; gap: 25px; padding: 10px 0; }
+  .workspace { grid-template-columns: 1fr; }
+  .summary { gap: 8px; }
+  .summary .card { padding: 14px; }
+  .heading-row { align-items: start; flex-wrap: wrap; }
+  .card { padding: 20px; }
+}
