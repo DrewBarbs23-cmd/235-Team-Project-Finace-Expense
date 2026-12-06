@@ -1,6 +1,6 @@
 # Simple Finance — CSC 235
 
-A PHP and MariaDB classroom app for recording income and expenses, tracking monthly budgets, and managing bills and savings goals. This version builds on the team project at [raeann-mclean/SimpleFinance](https://github.com/raeann-mclean/SimpleFinance). The September Node/SQLite prototype is a separate earlier implementation.
+A PHP and MariaDB classroom app for recording income and expenses, tracking monthly budgets, and managing bills and savings goals. This version builds on the team project at [raeann-mclean/SimpleFinance](https://github.com/raeann-mclean/SimpleFinance). The September Node/SQLite prototype is a separate earlier implementation. Existing SQLite database files stay ignored and are not deleted or imported into MariaDB by this update. Use the earlier prototype to read them, or plan a separate data import if needed.
 
 ## Run with XAMPP
 

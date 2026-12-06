@@ -3,3 +3,7 @@ var/
 test-results/
 node_modules/
 *.log
+data/
+*.db
+*.db-shm
+*.db-wal
