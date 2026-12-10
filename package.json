@@ -1,8 +1,9 @@
 {
-  "name": "csc235-finance-app",
-  "version": "1.0.0",
+  "name": "simplefinance-checks",
+  "version": "2.0.0",
   "private": true,
-  "description": "A simple income and expense tracker for CSC235",
-  "scripts": { "start": "node server.js", "test": "node --test tests/app.test.js" },
-  "engines": { "node": ">=22.13.0" }
+  "description": "Optional browser checks for the PHP classroom application",
+  "scripts": { "test:browser": "node tests/browser.cjs" },
+  "devDependencies": { "playwright": "1.62.1" },
+  "engines": { "node": ">=22" }
 }
